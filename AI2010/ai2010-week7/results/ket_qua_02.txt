@@ -1,0 +1,21 @@
+[1] MLP (16, 8) test accuracy: 0.956
+    Train accuracy: 0.99 | so epoch da chay: 746 | loss cuoi: 0.044
+    Ma tran nham lan (hang = thuc te, cot = du doan):
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  2 13]]
+              precision    recall  f1-score   support
+
+      setosa      1.000     1.000     1.000        15
+  versicolor      0.882     1.000     0.938        15
+   virginica      1.000     0.867     0.929        15
+
+    accuracy                          0.956        45
+   macro avg      0.961     0.956     0.955        45
+weighted avg      0.961     0.956     0.955        45
+
+Da luu results/mlp_loss_curve.png
+
+[3] MLP voi 10 random_state khac nhau (cung 1 cach chia train/test):
+    [0.956, 0.933, 0.911, 0.933, 0.911, 0.956, 0.933, 0.933, 0.911, 0.933]
+    trung binh = 0.931, do lech chuan = 0.016, min = 0.911, max = 0.956

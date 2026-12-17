@@ -1,0 +1,27 @@
+So mau train/test: 105 / 45
+
+[1] k-NN tu dau (k=5, khong chuan hoa) accuracy: 0.978
+[2] k-NN sklearn (k=5, co chuan hoa) accuracy: 0.911
+
+[3] Chon k bang CV 5 phan tren tap train (co chuan hoa):
+   k= 1  CV acc = 0.952
+   k= 2  CV acc = 0.933
+   k= 3  CV acc = 0.962
+   k= 4  CV acc = 0.952
+   k= 5  CV acc = 0.962
+   k= 6  CV acc = 0.943
+   k= 7  CV acc = 0.952
+   k= 8  CV acc = 0.952
+   k= 9  CV acc = 0.962
+   k=10  CV acc = 0.962
+   k=11  CV acc = 0.962
+   k=12  CV acc = 0.971
+   k=13  CV acc = 0.962
+   k=14  CV acc = 0.971
+   k=15  CV acc = 0.962
+-> k tot nhat theo CV: k=14 (CV acc = 0.971)
+   Test accuracy voi k=14: 0.956
+   Ma tran nham lan (hang = thuc te, cot = du doan):
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  2 13]]
